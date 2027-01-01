@@ -346,5 +346,6 @@ html[dir="rtl"] .prose h1, html[dir="rtl"] .prose h2, html[dir="rtl"] .prose h3 
 .prose code { direction: ltr; unicode-bidi: isolate; } /* Markdown samples keep their order on the Arabic page */
 
 /* ---------- Nav button (OWLMD-246): compact primary at 768 px and up ---------- */
-.btn-nav { display: none; min-height: var(--hit); padding: 0 16px; font-size: 0.875rem; }
+.btn-nav { display: none; min-height: 48px; padding: 0 16px; font-size: 0.875rem; white-space: nowrap; }
 @media (min-width: 768px) { .btn-nav { display: inline-flex; } }
+@media (min-width: 768px) and (max-width: 899px) { .btn-nav { padding: 0 10px; font-size: 0.8125rem; } } /* OWLMD-290 (2027-01-01): two store buttons fit beside the guide link */
